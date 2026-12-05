@@ -1,81 +1,54 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>ААрон авто</title>
-    <style>
-      body {
-        margin: 0;
-        padding: 0;
-        font-family: 'Arial', sans-serif;
-        background-color: #f2f2f2;
-        height: 100vh;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
-
-      .start-container {
-        text-align: center;
-      }
-
-      h1 {
-        font-size: 48px;
-        margin-bottom: 40px;
-        color: #333;
-      }
-
-      .start-button {
-        display: inline-block;
-        background-color: #007bff;
-        color: white;
-        text-decoration: none;
-        padding: 20px 40px;
-        font-size: 20px;
-        border-radius: 10px;
-        transition: background-color 0.3s ease;
-      }
-
-      .go-button {
-        position: absolute;       
-        top: 20px;                
-        right: 20px;              
-        display: inline-block;
-        background-color: #007bff;
-        color: white;
-        text-decoration: none;
-        padding: 20px 40px;
-        font-size: 20px;
-        border-radius: 10px;
-        transition: background-color 0.3s ease;
-      }
-      .to-button {
-        position: absolute;       
-        top: 20px;                
-        right: 220px;              
-        display: inline-block;
-        background-color: #007bff;
-        color: white;
-        text-decoration: none;
-        padding: 20px 40px;
-        font-size: 20px;
-        border-radius: 10px;
-        transition: background-color 0.3s ease;
-      }
-       
-
-      .start-button:hover {
-        background-color: #0056b3;
-      }
-    </style>
-  </head>
-  <body>
-    <div class="start-container">
-      <h1>ААрон авто</h1>
-      <a href="index.html" class="start-button">Начать запись к сервису</a>
-      <a href="o_proecte.html" class="go-button">О проекте</a>
-      <a href="resursy.html" class="to-button">Допольнителные ресурси</a>
-    </div>
-  </body>
-</html>
-
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ААрон авто — сервисный центр. Подберите услугу и оставьте заявку на обслуживание автомобиля.">
+  <title>ААрон авто — автосервис</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="container header-inner">
+  <a class="brand" href="glavni.html"><span class="brand-mark">A</span><span>ААрон авто<small>автосервис</small></span></a>
+  <nav class="nav"><a class="active" href="glavni.html">Главная</a><a href="index.html">Услуги</a><a href="o_proecte.html">О сервисе</a><a href="resursy.html">Полезное</a></nav>
+  <div class="header-actions"><a class="cart-link" href="korzina.html" aria-label="Корзина">🛒<span class="cart-count" data-cart-count>0</span></a><a class="button small" href="forms.html">Оставить заявку</a></div>
+</div></header>
+<main>
+<section class="hero"><div class="container hero-grid">
+  <div class="hero-copy"><span class="eyebrow">Сервис, которому доверяют</span><h1>Заботимся о вашем автомобиле</h1><p>Диагностика, обслуживание и ремонт — в одном месте. Выберите нужную услугу, а мы поможем разобраться с остальным.</p>
+    <div class="hero-buttons"><a class="button" href="index.html">Выбрать услугу <span aria-hidden="true">→</span></a><a class="button secondary" href="o_proecte.html">О сервисе</a></div>
+    <div class="hero-proof"><span><b>✓</b> Согласуем работы заранее</span><span><b>✓</b> Объясним простыми словами</span></div>
+  </div>
+  <div class="hero-art">
+    <div class="float-card rating"><span class="stars">★★★★★</span><span>Внимание к каждой детали</span></div>
+    <svg class="car-illustration" viewBox="0 0 640 330" role="img" aria-label="Иллюстрация автомобиля">
+      <defs><linearGradient id="carpaint" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2988ff"/><stop offset="1" stop-color="#0754bc"/></linearGradient></defs>
+      <ellipse cx="321" cy="272" rx="245" ry="25" fill="#6c8fb7" opacity=".22"/>
+      <path d="M92 220l20-59c8-23 27-39 51-45l91-22 52-55c11-12 25-18 42-18h98c24 0 43 12 57 31l46 65c29 8 52 24 61 47l16 56v37H91z" fill="url(#carpaint)"/>
+      <path d="M184 151l80-20 50-52c7-8 17-12 29-12h92c15 0 27 7 37 20l39 54z" fill="#d9edff"/>
+      <path d="M326 79l-4 72h202l-38-50c-8-12-19-22-35-22z" fill="#b9ddff"/>
+      <path d="M129 168h68m342 0h58" stroke="#b7ddff" stroke-width="8" stroke-linecap="round"/>
+      <path d="M98 218h518" stroke="#073e8f" stroke-width="7" opacity=".65"/>
+      <circle cx="204" cy="252" r="44" fill="#122337"/><circle cx="204" cy="252" r="22" fill="#cfdae5"/><circle cx="204" cy="252" r="9" fill="#6d8195"/>
+      <circle cx="511" cy="252" r="44" fill="#122337"/><circle cx="511" cy="252" r="22" fill="#cfdae5"/><circle cx="511" cy="252" r="9" fill="#6d8195"/>
+      <path d="M112 206h49m427 0h48" stroke="#ffd476" stroke-width="12" stroke-linecap="round"/>
+      <path d="M304 168h20" stroke="#bfe0ff" stroke-width="5" stroke-linecap="round"/>
+    </svg>
+    <div class="float-card book">Запись на обслуживание<span>Оставьте заявку онлайн</span></div>
+  </div>
+</div>
+<div class="container stats"><div class="stat"><strong>12+</strong><span>направлений услуг</span></div><div class="stat"><strong>1</strong><span>удобная заявка</span></div><div class="stat"><strong>100%</strong><span>прозрачность работ</span></div><div class="stat"><strong>Онлайн</strong><span>выбор услуг в любое время</span></div></div>
+</section>
+<section class="section"><div class="container">
+  <div class="section-head"><div><span class="eyebrow">Что мы делаем</span><h2>Всё важное для вашего авто</h2></div><p>От регулярного обслуживания до кузовных работ. Стоимость уточняется после осмотра и согласования.</p></div>
+  <div class="feature-grid">
+    <article class="feature-card"><div class="icon-box">⌕</div><h3>Диагностика</h3><p>Находим причину неисправности и объясняем, что действительно нужно сделать.</p></article>
+    <article class="feature-card"><div class="icon-box">⚙</div><h3>Обслуживание</h3><p>Помогаем поддерживать автомобиль в исправном состоянии и готовим его к сезону.</p></article>
+    <article class="feature-card"><div class="icon-box">✦</div><h3>Ремонт и кузов</h3><p>Согласуем план ремонта и подберём подходящее решение для вашего автомобиля.</p></article>
+  </div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="container"><div class="callout"><div><h2>Нужна помощь с выбором?</h2><p>Оставьте заявку и укажите, что беспокоит. Специалист уточнит детали и свяжется с вами.</p></div><a class="button" href="forms.html">Оставить заявку →</a></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><div><a class="brand" href="glavni.html"><span class="brand-mark">A</span><span>ААрон авто<small>автосервис</small></span></a><p>Учебный прототип сайта автосервиса.</p></div><div class="footer-links"><a href="index.html">Услуги</a><a href="korzina.html">Корзина</a><a href="forms.html">Заявка</a><a href="o_proecte.html">О проекте</a></div></div></footer>
+</body></html>
